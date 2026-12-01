@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Action Chess - Meme FX for Lichess</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; font: 15px/1.7 system-ui, "Segoe UI", "Malgun Gothic", sans-serif; background: #fff; color: #222; }
+  @media (prefers-color-scheme: dark) { body { background: #1e1d1b; color: #ddd; } a { color: #8ab4f8; } }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 24px; margin: 0 0 4px; }
+  h2 { font-size: 20px; margin: 40px 0 8px; padding-top: 24px; border-top: 1px solid #8884; }
+  h3 { font-size: 16px; margin: 24px 0 6px; }
+  .doc-meta { color: #888; font-size: 13px; }
+  nav a { margin-right: 12px; }
+</style>
+</head>
+<body>
+<main>
+<h1>Action Chess - Meme FX for Lichess</h1>
+<nav><a href="#ko">한국어</a><a href="#en">English</a></nav>
+<h2 id="ko">개인정보 처리방침</h2>
+
+<p class="doc-meta">시행일: 2026년 12월 2일</p>
+<p>Action Chess - Meme FX for Lichess의 만든이는 이용자의 정보를 수집하거나 받지 않습니다. 확장에는 만든이의 서버가 없으며, 확장이 다루는 정보는 내
+브라우저에 저장되거나 lichess로만 전송됩니다.</p>
+<h3>내 브라우저에 저장하는 정보</h3>
+<ul>
+  <li><b>설정</b>(어떤 효과를 어디에 적용했는지, 보드 설정, 음량, 언어 등): 확장 저장소(chrome.storage.local).</li>
+  <li><b>lichess 로그인 정보</b>(대국하기에서 로그인한 경우에만): lichess가 발급한 접근 토큰, lichess 아이디, 토큰 만료 시각,
+    허용한 권한. 확장 저장소(chrome.storage.local)에만 저장되며, lichess.org에 요청할 때만 쓰입니다.</li>
+  <li><b>설정 화면 편의 정보</b>(미리보기 소리 켜짐 여부): 이 브라우저의 페이지 저장소.</li>
+</ul>
+<h3>lichess 로그인</h3>
+<ul>
+  <li>lichess 공식 로그인(OAuth, PKCE)을 쓰며, 로그인은 lichess.org 창에서 이루어집니다. 확장은 lichess 비밀번호를 보거나
+    저장하지 않습니다.</li>
+  <li>요청하는 권한: <b>board:play</b>(대국하기), <b>follow:write</b>(플레이어 카드에서 팔로우·차단), <b>msg:write</b>(쪽지 보내기).</li>
+  <li>로그아웃하면 토큰을 이 브라우저에서 지우고 lichess에서도 폐기합니다. lichess.org 계정 설정에서도 언제든 접근을 취소할 수 있습니다.</li>
+</ul>
+<h3>lichess로 보내는 정보</h3>
+<ul>
+  <li><b>lichess.org 화면에서:</b> 지금 보고 있는 게임이 내가 두는 대국인지 확인하려고, 그 게임의 정보를 lichess.org에 요청합니다.</li>
+  <li><b>대국하기에서(로그인한 경우):</b> 내가 한 동작 — 대국 찾기, 수, 채팅, 무승부·무르기 제안과 답, 기권·중단, 도전과
+    재대국, 팔로우·차단, 쪽지 내용 — 을 내 계정으로 lichess API에 보냅니다. 상대 프로필·접속 상태, 끝난 대국의 PGN과 레이팅
+    변동을 lichess에서 받아 옵니다. 채팅과 쪽지 내용은 lichess에 저장되며 lichess의 개인정보 처리방침을 따릅니다.</li>
+  <li><b>소리와 이미지:</b> 수 소리, 보드 이미지, 기물 세트를 lichess의 파일 서버(lichess1.org)에서 불러옵니다. 이 요청에는
+    이용자 정보가 담기지 않습니다(일반 웹 요청처럼 lichess는 접속 정보를 받습니다).</li>
+  <li>그 밖의 서버로는 아무것도 보내지 않습니다. 분석 도구, 추적, 광고 SDK를 쓰지 않습니다.</li>
+</ul>
+<h3>제3자 제공</h3>
+<p>만든이는 이용자 정보를 받지 않으므로 판매하거나 제3자에게 제공하지 않습니다. 위의 lichess 전송은 이용자가 요청한 기능을
+위한 것입니다.</p>
+<h3>권한</h3>
+<ul>
+  <li><b>storage:</b> 설정과 lichess 로그인 정보 저장.</li>
+  <li><b>identity:</b> lichess 로그인 창을 열고 로그인 결과를 확장으로 받기.</li>
+  <li><b>https://lichess.org/*:</b> lichess 화면에 효과를 그리고, lichess API를 호출하기.</li>
+</ul>
+<h3>외부 링크</h3>
+<p>푸터의 외부 링크(YouTube 등)<span data-feature="donate">나 후원 수단(Buy me a coffee)</span>을 이용하면 해당 서비스의 개인정보 처리방침이 적용됩니다.</p>
+<h3>삭제</h3>
+<p>대국하기의 로그아웃은 로그인 정보를 지우고 토큰을 폐기합니다. 설정 → 초기화로 설정을 언제든 지울 수 있습니다. 확장을
+삭제하면 이 브라우저에 저장된 정보가 모두 지워집니다(로그아웃하지 않고 삭제했다면 lichess.org 계정 설정에서 접근을 취소할 수
+있습니다).</p>
+<h3>변경</h3>
+<p>처리방침이 바뀌면 이 화면에 시행일과 함께 반영합니다. 문의: creativearea03@gmail.com</p>
+<h2 id="en" lang="en">Privacy policy</h2>
+<div lang="en">
+<p class="doc-meta">Effective: December 2, 2026</p>
+<p>The author of Action Chess - Meme FX for Lichess does not collect or receive any information about you. The extension has no server of its own:
+what it handles stays in your browser or goes to lichess only.</p>
+<h3>Stored in your browser</h3>
+<ul>
+  <li><b>Settings</b> (which effects are on and where, board settings, volume, language…): extension storage
+    (chrome.storage.local).</li>
+  <li><b>lichess sign-in</b> (only if you sign in on Play): the access token lichess issued, your lichess username, the
+    token's expiry and the permissions you granted. Kept in extension storage (chrome.storage.local) only, and used only
+    for requests to lichess.org.</li>
+  <li><b>Settings-page convenience</b> (preview sound on/off): this browser's page storage.</li>
+</ul>
+<h3>lichess sign-in</h3>
+<ul>
+  <li>lichess's official sign-in (OAuth with PKCE), done in a lichess.org window. The extension never sees or stores your
+    lichess password.</li>
+  <li>Permissions asked: <b>board:play</b> (Play), <b>follow:write</b> (follow / block from the player card),
+    <b>msg:write</b> (sending messages).</li>
+  <li>Signing out deletes the token from this browser and revokes it at lichess. You can also revoke access at any time
+    in your lichess.org account settings.</li>
+</ul>
+<h3>What goes to lichess</h3>
+<ul>
+  <li><b>On lichess.org pages:</b> to tell whether you are playing the game on screen, the extension asks lichess.org for
+    that game's info.</li>
+  <li><b>On Play (signed in):</b> what you do — seeking a game, moves, chat, draw and takeback offers and answers,
+    resign / abort, challenges and rematches, follow / block, message text — is sent to the lichess API under your
+    account. Opponent profiles and online status, finished games' PGN and rating changes are fetched from lichess. Chat
+    and messages are stored by lichess and covered by lichess's privacy policy.</li>
+  <li><b>Sounds and images:</b> move sounds, board images and piece sets are loaded from lichess's file server
+    (lichess1.org). These requests carry no information about you (like any web request, lichess sees the connection).</li>
+  <li>Nothing is sent to any other server. No analytics, tracking or ad SDKs.</li>
+</ul>
+<h3>Sharing</h3>
+<p>The author receives no user information, so none is sold or shared with third parties. The transfers to lichess above
+serve the features you use.</p>
+<h3>Permissions</h3>
+<ul>
+  <li><b>storage:</b> to save settings and the lichess sign-in.</li>
+  <li><b>identity:</b> to open lichess's sign-in window and receive its result in the extension.</li>
+  <li><b>https://lichess.org/*:</b> to draw effects on lichess pages and to call the lichess API.</li>
+</ul>
+<h3>External links</h3>
+<p>Using the footer's outside links (YouTube…)<span data-feature="donate"> or the support options (Buy Me a
+Coffee)</span> is covered by those services' privacy policies.</p>
+<h3>Deletion</h3>
+<p>Signing out on Play deletes the sign-in and revokes the token. Settings → Reset clears the settings at any time.
+Removing the extension deletes everything it stored in this browser (if you remove it without signing out, revoke the
+access in your lichess.org account settings).</p>
+<h3>Changes</h3>
+<p>Changes are published here with a new effective date. Contact: creativearea03@gmail.com</p></div>
+</main>
+</body>
+</html>
